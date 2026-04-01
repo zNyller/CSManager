@@ -1,0 +1,131 @@
+{
+    "time_jogador": [
+        {
+            "nome": "flameZ",
+            "role": "Entry",
+            "habilidade": 91,
+            "preco": 13000000
+        },
+        {
+            "nome": "apEX",
+            "role": "IGL",
+            "habilidade": 88,
+            "preco": 10500000
+        },
+        {
+            "nome": "m0NESY",
+            "role": "AWPer",
+            "habilidade": 95,
+            "preco": 23000000
+        },
+        {
+            "nome": "KSCERATO",
+            "role": "Rifler",
+            "habilidade": 89,
+            "preco": 11500000
+        },
+        {
+            "nome": "dumau",
+            "role": "Rifler",
+            "habilidade": 83,
+            "preco": 6500000
+        }
+    ],
+    "orcamento": 500000,
+    "moral": 50,
+    "ranking_pontos": 0,
+    "historico_partidas": [],
+    "historico_torneios": [],
+    "hltv_entries": [],
+    "mes_atual": 1,
+    "nome_time": "DestroyerS",
+    "temporada_atual": 1,
+    "evento_atual": 0,
+    "career": {
+        "fama": 10,
+        "careers": {
+            "flameZ": {
+                "nome": "flameZ",
+                "xp": 0,
+                "nivel": 1,
+                "kills_totais": 0,
+                "mvps_totais": 0,
+                "torneios_disputados": 0,
+                "titulos": 0
+            },
+            "apEX": {
+                "nome": "apEX",
+                "xp": 0,
+                "nivel": 1,
+                "kills_totais": 0,
+                "mvps_totais": 0,
+                "torneios_disputados": 0,
+                "titulos": 0
+            },
+            "m0NESY": {
+                "nome": "m0NESY",
+                "xp": 0,
+                "nivel": 1,
+                "kills_totais": 0,
+                "mvps_totais": 0,
+                "torneios_disputados": 0,
+                "titulos": 0
+            },
+            "KSCERATO": {
+                "nome": "KSCERATO",
+                "xp": 0,
+                "nivel": 1,
+                "kills_totais": 0,
+                "mvps_totais": 0,
+                "torneios_disputados": 0,
+                "titulos": 0
+            },
+            "dumau": {
+                "nome": "dumau",
+                "xp": 0,
+                "nivel": 1,
+                "kills_totais": 0,
+                "mvps_totais": 0,
+                "torneios_disputados": 0,
+                "titulos": 0
+            }
+        },
+        "rivalidades": {},
+        "objetivos": [
+            {
+                "id": "hltv_t1",
+                "descricao": "Alcan\u00e7ar 150 pts no ranking HLTV",
+                "tipo": "hltv",
+                "meta": 150,
+                "atual": 0,
+                "concluido": false,
+                "recompensa_desc": "+$3M de patrocinador",
+                "recompensa_valor": 3000000
+            },
+            {
+                "id": "semifinal_t1",
+                "descricao": "Chegar a pelo menos 1 semifinal",
+                "tipo": "semifinal",
+                "meta": 1,
+                "atual": 0,
+                "concluido": false,
+                "recompensa_desc": "+10 de Fama",
+                "recompensa_valor": 10
+            },
+            {
+                "id": "prize_t1",
+                "descricao": "Acumular $75K em prize money",
+                "tipo": "prize",
+                "meta": 75000,
+                "atual": 0,
+                "concluido": false,
+                "recompensa_desc": "+$1M de b\u00f4nus",
+                "recompensa_valor": 1000000
+            }
+        ],
+        "manchetes": [],
+        "titulos_totais": 0,
+        "finais_disputadas": 0,
+        "torneios_totais": 0
+    }
+}
